@@ -1,0 +1,304 @@
+<!-- Historial de logs creado por la herramienta. Archivo inicial vacío. -->
+21:55:36 - 
+=== TEST 1: GET Posts ===
+21:55:36 - Codigo de estado 200 - correcto
+21:55:36 - Estructura JSON correcta
+21:55:36 - Estructura del post correcta
+21:55:36 - Tipos de datos correctos
+21:55:36 - Test GET Posts completado exitosamente!
+21:55:36 - 
+=== TEST 2: POST Create Post ===
+21:55:37 - Estructura de respuesta correcta
+21:55:37 - Datos guardados correctamente
+21:55:37 - ID asignado correctamente
+21:55:37 - Test CREATE Post completado exitosamente!
+21:55:37 - 
+=== TEST 3: DELETE Post ===
+21:55:37 - Codigo de estado 200 - correcto
+21:55:37 - Respuesta DELETE correcta
+21:55:37 - Test DELETE Post completado exitosamente!
+2026-07-06 22:02:47,762 - INFO - 
+=== TEST 1: GET Posts ===
+2026-07-06 22:02:48,059 - INFO - Codigo de estado 200 - correcto
+2026-07-06 22:02:48,060 - INFO - Estructura JSON correcta
+2026-07-06 22:02:48,060 - INFO - Estructura del post correcta
+2026-07-06 22:02:48,060 - INFO - Tipos de datos correctos
+2026-07-06 22:02:48,060 - INFO - Test GET Posts completado exitosamente!
+2026-07-06 22:02:48,062 - INFO - 
+=== TEST 2: POST Create Post ===
+2026-07-06 22:02:48,474 - INFO - Estructura de respuesta correcta
+2026-07-06 22:02:48,474 - INFO - Datos guardados correctamente
+2026-07-06 22:02:48,474 - INFO - ID asignado correctamente
+2026-07-06 22:02:48,474 - INFO - Test CREATE Post completado exitosamente!
+2026-07-06 22:02:48,476 - INFO - 
+=== TEST 3: DELETE Post ===
+2026-07-06 22:02:48,881 - INFO - Codigo de estado 200 - correcto
+2026-07-06 22:02:48,881 - INFO - Respuesta DELETE correcta
+2026-07-06 22:02:48,881 - INFO - Test DELETE Post completado exitosamente!
+2026-07-06 22:06:56,506 - INFO - 
+=== TEST 1: GET Posts ===
+2026-07-06 22:06:56,803 - INFO - Codigo de estado 200 - correcto
+2026-07-06 22:06:56,804 - INFO - Estructura JSON correcta
+2026-07-06 22:06:56,804 - INFO - Estructura del post correcta
+2026-07-06 22:06:56,804 - INFO - Tipos de datos correctos
+2026-07-06 22:06:56,804 - INFO - Test GET Posts completado exitosamente!
+2026-07-06 22:06:56,807 - INFO - 
+=== TEST 2: POST Create Post ===
+2026-07-06 22:06:57,225 - INFO - Estructura de respuesta correcta
+2026-07-06 22:06:57,225 - INFO - Datos guardados correctamente
+2026-07-06 22:06:57,225 - INFO - ID asignado correctamente
+2026-07-06 22:06:57,226 - INFO - Test CREATE Post completado exitosamente!
+2026-07-06 22:06:57,228 - INFO - 
+=== TEST 3: DELETE Post ===
+2026-07-06 22:06:57,641 - INFO - Codigo de estado 200 - correcto
+2026-07-06 22:06:57,641 - INFO - Respuesta DELETE correcta
+2026-07-06 22:06:57,641 - INFO - Test DELETE Post completado exitosamente!
+22:10:26 - 
+=== TEST 1: GET Posts ===
+22:10:26 - Codigo de estado 200 - correcto
+22:10:26 - Estructura JSON correcta
+22:10:26 - Estructura del post correcta
+22:10:26 - Tipos de datos correctos
+22:10:26 - Test GET Posts completado exitosamente!
+22:10:26 - 
+=== TEST 2: POST Create Post ===
+22:10:26 - Estructura de respuesta correcta
+22:10:26 - Datos guardados correctamente
+22:10:26 - ID asignado correctamente
+22:10:26 - Test CREATE Post completado exitosamente!
+22:10:26 - 
+=== TEST 3: DELETE Post ===
+22:10:27 - Codigo de estado 200 - correcto
+22:10:27 - Respuesta DELETE correcta
+22:10:27 - Test DELETE Post completado exitosamente!
+00:51:56 - 
+=== TEST 1: GET Posts ===
+00:51:56 - Codigo de estado 200 - correcto
+00:51:56 - Estructura JSON correcta
+00:51:56 - Estructura del post correcta
+00:51:56 - Tipos de datos correctos
+00:51:56 - Test GET Posts completado exitosamente!
+00:51:56 - 
+=== TEST 2: POST Create Post ===
+00:51:57 - Estructura de respuesta correcta
+00:51:57 - Datos guardados correctamente
+00:51:57 - ID asignado correctamente
+00:51:57 - Test CREATE Post completado exitosamente!
+00:51:57 - 
+=== TEST 3: DELETE Post ===
+00:51:57 - Codigo de estado 200 - correcto
+00:51:57 - Respuesta DELETE correcta
+00:51:57 - Test DELETE Post completado exitosamente!
+01:00:34 - 
+=== TEST 1: GET Posts ===
+01:00:34 - Codigo de estado 200 - correcto
+01:00:34 - Estructura JSON correcta
+01:00:34 - Estructura del post correcta
+01:00:34 - Tipos de datos correctos
+01:00:34 - Test GET Posts completado exitosamente!
+01:00:34 - 
+=== TEST 2: POST Create Post ===
+01:00:34 - Estructura de respuesta correcta
+01:00:34 - Datos guardados correctamente
+01:00:34 - ID asignado correctamente
+01:00:34 - Test CREATE Post completado exitosamente!
+01:00:34 - 
+=== TEST 3: DELETE Post ===
+01:00:35 - Codigo de estado 200 - correcto
+01:00:35 - Respuesta DELETE correcta
+01:00:35 - Test DELETE Post completado exitosamente!
+01:05:56 - 
+=== TEST 1: GET Posts ===
+01:05:57 - Codigo de estado 200 - correcto
+01:05:57 - Estructura JSON correcta
+01:05:57 - Estructura del post correcta
+01:05:57 - Tipos de datos correctos
+01:05:57 - Test GET Posts completado exitosamente!
+01:05:57 - 
+=== TEST 2: POST Create Post ===
+01:05:57 - Estructura de respuesta correcta
+01:05:57 - Datos guardados correctamente
+01:05:57 - ID asignado correctamente
+01:05:57 - Test CREATE Post completado exitosamente!
+01:05:57 - 
+=== TEST 3: DELETE Post ===
+01:05:57 - Codigo de estado 200 - correcto
+01:05:57 - Respuesta DELETE correcta
+01:05:57 - Test DELETE Post completado exitosamente!
+01:07:20 - Fallo detectado. Captura guardada en E:\QA Automatization\AFTER LAB - ENTREGA FINAL - Profe Colombiano FUNCIONA\After lab - EntregaFinal\reporte\screenshots\test_test_force_fail.py_test_force_failure_1783397240.png
+01:08:49 - 
+=== TEST 1: GET Posts ===
+01:08:49 - Codigo de estado 200 - correcto
+01:08:49 - Estructura JSON correcta
+01:08:49 - Estructura del post correcta
+01:08:49 - Tipos de datos correctos
+01:08:49 - Test GET Posts completado exitosamente!
+01:08:49 - 
+=== TEST 2: POST Create Post ===
+01:08:50 - Estructura de respuesta correcta
+01:08:50 - Datos guardados correctamente
+01:08:50 - ID asignado correctamente
+01:08:50 - Test CREATE Post completado exitosamente!
+01:08:50 - 
+=== TEST 3: DELETE Post ===
+01:08:50 - Codigo de estado 200 - correcto
+01:08:50 - Respuesta DELETE correcta
+01:08:50 - Test DELETE Post completado exitosamente!
+01:25:01 - 
+=== TEST 1: GET Posts ===
+01:25:02 - Codigo de estado 200 - correcto
+01:25:02 - Estructura JSON correcta
+01:25:02 - Estructura del post correcta
+01:25:02 - Tipos de datos correctos
+01:25:02 - Test GET Posts completado exitosamente!
+01:25:02 - 
+=== TEST 2: POST Create Post ===
+01:25:02 - Estructura de respuesta correcta
+01:25:02 - Datos guardados correctamente
+01:25:02 - ID asignado correctamente
+01:25:02 - Test CREATE Post completado exitosamente!
+01:25:02 - 
+=== TEST 3: DELETE Post ===
+01:25:03 - Codigo de estado 200 - correcto
+01:25:03 - Respuesta DELETE correcta
+01:25:03 - Test DELETE Post completado exitosamente!
+01:26:18 - Fallo detectado. Captura guardada en E:\QA Automatization\AFTER LAB - ENTREGA FINAL - Profe Colombiano FUNCIONA\After lab - EntregaFinal\reporte\screenshots\After_lab_-_EntregaFinal_test_test_checkout_page.py_test_checkout_validation_1783398378.png
+01:33:45 - Fallo detectado. Captura guardada en E:\QA Automatization\AFTER LAB - ENTREGA FINAL - Profe Colombiano FUNCIONA\After lab - EntregaFinal\reporte\screenshots\test_test_checkout_page.py_test_checkout_validation_1783398825.png
+01:34:43 - Fallo detectado. Captura guardada en E:\QA Automatization\AFTER LAB - ENTREGA FINAL - Profe Colombiano FUNCIONA\After lab - EntregaFinal\reporte\screenshots\test_test_checkout_page.py_test_checkout_validation_1783398883.png
+01:36:03 - Fallo detectado. Captura guardada en E:\QA Automatization\AFTER LAB - ENTREGA FINAL - Profe Colombiano FUNCIONA\After lab - EntregaFinal\reporte\screenshots\test_test_checkout_page.py_test_checkout_validation_1783398963.png
+01:42:15 - Fallo detectado. Captura guardada en E:\QA Automatization\AFTER LAB - ENTREGA FINAL - Profe Colombiano FUNCIONA\After lab - EntregaFinal\reporte\screenshots\test_test_checkout_page.py_test_checkout_validation_1783399335.png
+01:44:37 - 
+=== TEST 1: GET Posts ===
+01:44:37 - Codigo de estado 200 - correcto
+01:44:37 - Estructura JSON correcta
+01:44:37 - Estructura del post correcta
+01:44:37 - Tipos de datos correctos
+01:44:37 - Test GET Posts completado exitosamente!
+01:44:37 - 
+=== TEST 2: POST Create Post ===
+01:44:38 - Estructura de respuesta correcta
+01:44:38 - Datos guardados correctamente
+01:44:38 - ID asignado correctamente
+01:44:38 - Test CREATE Post completado exitosamente!
+01:44:38 - 
+=== TEST 3: DELETE Post ===
+01:44:38 - Codigo de estado 200 - correcto
+01:44:38 - Respuesta DELETE correcta
+01:44:38 - Test DELETE Post completado exitosamente!
+01:45:53 - Fallo detectado. Captura guardada en E:\QA Automatization\AFTER LAB - ENTREGA FINAL - Profe Colombiano FUNCIONA\After lab - EntregaFinal\reporte\screenshots\After_lab_-_EntregaFinal_test_test_checkout_page.py_test_checkout_validation_1783399553.png
+02:00:06 - 
+=== TEST 1: GET Posts ===
+02:00:06 - Codigo de estado 200 - correcto
+02:00:06 - Estructura JSON correcta
+02:00:06 - Estructura del post correcta
+02:00:06 - Tipos de datos correctos
+02:00:06 - Test GET Posts completado exitosamente!
+02:00:06 - 
+=== TEST 2: POST Create Post ===
+02:00:07 - Estructura de respuesta correcta
+02:00:07 - Datos guardados correctamente
+02:00:07 - ID asignado correctamente
+02:00:07 - Test CREATE Post completado exitosamente!
+02:00:07 - 
+=== TEST 3: DELETE Post ===
+02:00:07 - Codigo de estado 200 - correcto
+02:00:07 - Respuesta DELETE correcta
+02:00:07 - Test DELETE Post completado exitosamente!
+02:01:22 - Fallo detectado. Captura guardada en E:\QA Automatization\AFTER LAB - ENTREGA FINAL - Profe Colombiano FUNCIONA\After lab - EntregaFinal\reporte\screenshots\After_lab_-_EntregaFinal_test_test_checkout_page.py_test_checkout_validation_1783400482.png
+02:12:22 - 
+=== TEST 1: GET Posts ===
+02:12:22 - Codigo de estado 200 - correcto
+02:12:22 - Estructura JSON correcta
+02:12:22 - Estructura del post correcta
+02:12:22 - Tipos de datos correctos
+02:12:22 - Test GET Posts completado exitosamente!
+02:12:22 - 
+=== TEST 2: POST Create Post ===
+02:12:23 - Estructura de respuesta correcta
+02:12:23 - Datos guardados correctamente
+02:12:23 - ID asignado correctamente
+02:12:23 - Test CREATE Post completado exitosamente!
+02:12:23 - 
+=== TEST 3: DELETE Post ===
+02:12:23 - Codigo de estado 200 - correcto
+02:12:23 - Respuesta DELETE correcta
+02:12:23 - Test DELETE Post completado exitosamente!
+02:13:38 - Fallo detectado. Captura guardada en E:\QA Automatization\AFTER LAB - ENTREGA FINAL - Profe Colombiano FUNCIONA\After lab - EntregaFinal\reporte\screenshots\After_lab_-_EntregaFinal_test_test_checkout_page.py_test_checkout_validation_1783401218.png
+02:15:16 - Fallo detectado. Captura guardada en E:\QA Automatization\AFTER LAB - ENTREGA FINAL - Profe Colombiano FUNCIONA\After lab - EntregaFinal\reporte\screenshots\test_test_checkout_page.py_test_checkout_validation_1783401316.png
+02:22:24 - 
+=== TEST 1: GET Posts ===
+02:22:24 - Codigo de estado 200 - correcto
+02:22:24 - Estructura JSON correcta
+02:22:24 - Estructura del post correcta
+02:22:24 - Tipos de datos correctos
+02:22:24 - Test GET Posts completado exitosamente!
+02:22:24 - 
+=== TEST 2: POST Create Post ===
+02:22:25 - Estructura de respuesta correcta
+02:22:25 - Datos guardados correctamente
+02:22:25 - ID asignado correctamente
+02:22:25 - Test CREATE Post completado exitosamente!
+02:22:25 - 
+=== TEST 3: DELETE Post ===
+02:22:25 - Codigo de estado 200 - correcto
+02:22:25 - Respuesta DELETE correcta
+02:22:25 - Test DELETE Post completado exitosamente!
+02:23:40 - Fallo detectado. Captura guardada en E:\QA Automatization\AFTER LAB - ENTREGA FINAL - Profe Colombiano FUNCIONA\After lab - EntregaFinal\reporte\screenshots\After_lab_-_EntregaFinal_test_test_checkout_page.py_test_checkout_validation_1783401820.png
+02:28:05 - 
+=== TEST 1: GET Posts ===
+02:28:05 - Codigo de estado 200 - correcto
+02:28:05 - Estructura JSON correcta
+02:28:05 - Estructura del post correcta
+02:28:05 - Tipos de datos correctos
+02:28:05 - Test GET Posts completado exitosamente!
+02:28:05 - 
+=== TEST 2: POST Create Post ===
+02:28:05 - Estructura de respuesta correcta
+02:28:05 - Datos guardados correctamente
+02:28:05 - ID asignado correctamente
+02:28:05 - Test CREATE Post completado exitosamente!
+02:28:05 - 
+=== TEST 3: DELETE Post ===
+02:28:06 - Codigo de estado 200 - correcto
+02:28:06 - Respuesta DELETE correcta
+02:28:06 - Test DELETE Post completado exitosamente!
+02:29:20 - Fallo detectado. Captura guardada en E:\QA Automatization\AFTER LAB - ENTREGA FINAL - Profe Colombiano FUNCIONA\After lab - EntregaFinal\reporte\screenshots\After_lab_-_EntregaFinal_test_test_checkout_page.py_test_checkout_validation_1783402160.png
+02:30:46 - Fallo detectado. Captura guardada en E:\QA Automatization\AFTER LAB - ENTREGA FINAL - Profe Colombiano FUNCIONA\After lab - EntregaFinal\reporte\screenshots\test_test_checkout_page.py_test_checkout_validation_1783402246.png
+02:41:36 - 
+=== TEST 1: GET Posts ===
+02:41:37 - Codigo de estado 200 - correcto
+02:41:37 - Estructura JSON correcta
+02:41:37 - Estructura del post correcta
+02:41:37 - Tipos de datos correctos
+02:41:37 - Test GET Posts completado exitosamente!
+02:41:37 - 
+=== TEST 2: POST Create Post ===
+02:41:37 - Estructura de respuesta correcta
+02:41:37 - Datos guardados correctamente
+02:41:37 - ID asignado correctamente
+02:41:37 - Test CREATE Post completado exitosamente!
+02:41:37 - 
+=== TEST 3: DELETE Post ===
+02:41:38 - Codigo de estado 200 - correcto
+02:41:38 - Respuesta DELETE correcta
+02:41:38 - Test DELETE Post completado exitosamente!
+02:42:53 - Fallo detectado. Captura guardada en E:\QA Automatization\AFTER LAB - ENTREGA FINAL - Profe Colombiano FUNCIONA\After lab - EntregaFinal\reporte\screenshots\After_lab_-_EntregaFinal_test_test_checkout_page.py_test_checkout_validation_1783402973.png
+03:07:20 - 
+=== TEST 1: GET Posts ===
+03:07:21 - Codigo de estado 200 - correcto
+03:07:21 - Estructura JSON correcta
+03:07:21 - Estructura del post correcta
+03:07:21 - Tipos de datos correctos
+03:07:21 - Test GET Posts completado exitosamente!
+03:07:21 - 
+=== TEST 2: POST Create Post ===
+03:07:21 - Estructura de respuesta correcta
+03:07:21 - Datos guardados correctamente
+03:07:21 - ID asignado correctamente
+03:07:21 - Test CREATE Post completado exitosamente!
+03:07:21 - 
+=== TEST 3: DELETE Post ===
+03:07:21 - Codigo de estado 200 - correcto
+03:07:21 - Respuesta DELETE correcta
+03:07:21 - Test DELETE Post completado exitosamente!
+03:08:37 - Fallo detectado. Captura guardada en E:\QA Automatization\AFTER LAB - ENTREGA FINAL - Profe Colombiano FUNCIONA\After lab - EntregaFinal\reporte\screenshots\After_lab_-_EntregaFinal_test_test_checkout_page.py_test_checkout_validation_1783404517.png
